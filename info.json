@@ -1,0 +1,12 @@
+{
+    "name": "loaded-turrets-continued",
+    "version": "1.0.0",
+    "title": "Loaded Turrets Continued",
+    "author": "unequalledmatt (original mod by infogulch)",
+    "homepage": "https://github.com/matth1again/loaded-turrets-continued",
+    "factorio_version": "2.0",
+    "dependencies": [
+        "base >= 2.0"
+    ],
+    "description": "A fork of infogulch's Loaded Turrets, updated to be compatible with Factorio 2.0. Recipes to craft turrets with pre-filled ammo which are ready to fire soon after being placed."
+}
